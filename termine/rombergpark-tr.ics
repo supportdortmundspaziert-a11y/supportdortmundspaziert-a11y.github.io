@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dortmund spaziert//Termine//DE
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rombergpark-20270103@dortmundspaziert.de
+DTSTAMP:20261104T110000Z
+DTSTART:20270103T110000Z
+DTEND:20270103T123000Z
+SUMMARY:Dortmund spaziert yürüyüşü: Rombergpark
+LOCATION:Parkplatz\, Am Rombergpark\, 44225 Dortmund
+URL:https://dortmundspaziert.de/tr/
+END:VEVENT
+END:VCALENDAR

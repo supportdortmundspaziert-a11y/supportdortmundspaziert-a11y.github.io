@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dortmund spaziert//Termine//DE
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fredenbaumpark-20270207@dortmundspaziert.de
+DTSTAMP:20261209T110000Z
+DTSTART:20270207T110000Z
+DTEND:20270207T123000Z
+SUMMARY:Walk with Dortmund spaziert: Fredenbaumpark
+LOCATION:Parkplatz Naturmuseum\, 44145 Dortmund
+URL:https://dortmundspaziert.de/en/
+END:VEVENT
+END:VCALENDAR

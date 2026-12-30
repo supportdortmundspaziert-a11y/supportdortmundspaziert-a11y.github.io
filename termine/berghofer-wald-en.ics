@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dortmund spaziert//Termine//DE
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:berghofer-wald-20270404@dortmundspaziert.de
+DTSTAMP:20270203T100000Z
+DTSTART:20270404T100000Z
+DTEND:20270404T113000Z
+SUMMARY:Walk with Dortmund spaziert: Berghofer Wald
+LOCATION:Ev. Friedhof Berghofen\, Schöner Pfad 20\, 44269 Do
+ rtmund
+URL:https://dortmundspaziert.de/en/
+END:VEVENT
+END:VCALENDAR

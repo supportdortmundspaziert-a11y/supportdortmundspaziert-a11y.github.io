@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dortmund spaziert//Termine//DE
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bittermark-20270307@dortmundspaziert.de
+DTSTAMP:20270106T110000Z
+DTSTART:20270307T110000Z
+DTEND:20270307T123000Z
+SUMMARY:Spaziergang mit Dortmund spaziert: Stadtwald Bitterm
+ ark
+LOCATION:Radlertreff am Augustinum\, Kirchhörder Straße 101\
+ , 44229 Dortmund
+URL:https://dortmundspaziert.de/
+END:VEVENT
+END:VCALENDAR
