@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://dortmundspaziert.de/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dortmundspaziert.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dortmundspaziert.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dortmundspaziert.de/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dortmundspaziert.de/"/>
+  </url>
+  <url>
+    <loc>https://dortmundspaziert.de/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dortmundspaziert.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dortmundspaziert.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dortmundspaziert.de/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dortmundspaziert.de/"/>
+  </url>
+  <url>
+    <loc>https://dortmundspaziert.de/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dortmundspaziert.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dortmundspaziert.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://dortmundspaziert.de/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dortmundspaziert.de/"/>
+  </url>
+  <url>
+    <loc>https://dortmundspaziert.de/rombergpark/</loc>
+  </url>
+  <url>
+    <loc>https://dortmundspaziert.de/fredenbaumpark/</loc>
+  </url>
+  <url>
+    <loc>https://dortmundspaziert.de/bittermark/</loc>
+  </url>
+  <url>
+    <loc>https://dortmundspaziert.de/berghofer-wald/</loc>
+  </url>
+</urlset>
