@@ -211,6 +211,10 @@ html:not(.js) .formular { display: none; }
 .walk-oben { align-items: start; }
 .seite-block { padding: 0 var(--rand) var(--luft); }
 .seite-block h2 { margin-bottom: 1.25rem; }
+.geschichte { display: grid; gap: 1.25rem clamp(1.5rem, 3.5vw, 3.5rem); }
+.geschichte > div { padding-top: 1rem; border-top: 1px solid var(--linie); }
+.geschichte dt { margin-bottom: .35rem; font-size: 1.5rem; font-weight: 600; line-height: 1.2; letter-spacing: -.02em; color: var(--wald); }
+.geschichte dd { color: var(--leise); }
 .fotos { display: grid; gap: clamp(1rem, 1.7vw, 1.5rem); margin-top: 2rem; }
 .fotos img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }
 .text { padding: clamp(2.5rem, 5vw, 4.5rem) var(--rand) var(--luft); }
@@ -234,6 +238,7 @@ html:not(.js) .formular { display: none; }
   .hero-bild { height: clamp(32rem, calc(100svh - 8.5rem), 46rem); }
   .hero-bild > img { height: 100%; aspect-ratio: auto; }
   .walk { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .geschichte { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .eintrag { grid-template: "nr kopf bild" auto "nr text bild" 1fr / clamp(5rem, 9vw, 9rem) minmax(0, 1fr) minmax(0, 1fr); gap: 1.75rem clamp(1.5rem, 3.5vw, 3.5rem); }
   .eintrag::before { margin-top: .04em; }
   .walk .fakten > div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; }
